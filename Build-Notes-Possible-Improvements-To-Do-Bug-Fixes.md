@@ -1,7 +1,9 @@
 # Placeshare Notes
 
 ## Important - Install Realm Cocoapod Prior To Using
-*See pod.file.
+* See pod.file.
+* This is written in Swift 3 and uses Xcode 8.1
+
 ## Main Screen
   * When you first open the app, I prompt the user to give their first and last name. I have a function that checks whether a bool was set for the user adding their name and it saving to NSUserDefaults. 
   * The main action is the Share New Place button on the bottom of the main screen. 
